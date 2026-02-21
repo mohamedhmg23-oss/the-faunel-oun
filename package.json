@@ -1,0 +1,27 @@
+{
+    "name":  "gooda-gym",
+    "private":  true,
+    "version":  "0.0.0",
+    "type":  "module",
+    "scripts":  {
+                    "preview":  "vite preview",
+                    "build":  "vite build",
+                    "dev":  "vite",
+                    "publish":  "git add . \u0026\u0026 git commit -m \"auto update\" \u0026\u0026 git push",
+                    "deploy":  "npm run build \u0026\u0026 npx gh-pages -d dist"
+                },
+    "dependencies":  {
+                         "@google/genai":  "^1.41.0",
+                         "firebase":  "^12.9.0",
+                         "react":  "^18.2.0",
+                         "react-dom":  "^18.2.0",
+                         "vite-plugin-pwa":  "^1.2.0"
+                     },
+    "devDependencies":  {
+                            "@types/node":  "^22.14.0",
+                            "@vitejs/plugin-react":  "^5.0.0",
+                            "gh-pages":  "^6.3.0",
+                            "typescript":  "~5.8.2",
+                            "vite":  "^6.2.0"
+                        }
+}

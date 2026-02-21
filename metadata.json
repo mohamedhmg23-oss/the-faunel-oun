@@ -1,0 +1,8 @@
+{
+  "name": "GOODA GYM",
+  "description": "Production-grade secure gym management system with location-based access control, personalized workouts, and real-time admin oversight.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
